@@ -56,5 +56,9 @@ backend/logs/
 # 上传文件
 backend/uploads/
 
+# OpenViking 本地数据
+openviking_data/
+backend/openviking_data/
+
 # Docker 数据
 data/

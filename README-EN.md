@@ -102,6 +102,7 @@ Click the image to watch MiroFish's deep prediction of the lost ending based on 
 | **Node.js** | 18+ | Frontend runtime, includes npm | `node -v` |
 | **Python** | ≥3.11, ≤3.12 | Backend runtime | `python --version` |
 | **uv** | Latest | Python package manager | `uv --version` |
+| **OpenViking** | Latest | Self-hosted context database (local mode, no signup) | [github.com/volcengine/OpenViking](https://github.com/volcengine/OpenViking) |
 
 #### 1. Configure Environment Variables
 
@@ -122,9 +123,10 @@ LLM_API_KEY=your_api_key
 LLM_BASE_URL=https://dashscope.aliyuncs.com/compatible-mode/v1
 LLM_MODEL_NAME=qwen-plus
 
-# Zep Cloud Configuration
-# Free monthly quota is sufficient for simple usage: https://app.getzep.com/
-ZEP_API_KEY=your_zep_api_key
+# OpenViking Configuration (self-hosted context database, no signup required)
+# Runs locally by default — no API key needed
+# Project: https://github.com/volcengine/OpenViking
+OPENVIKING_MODE=local
 ```
 
 #### 2. Install Dependencies

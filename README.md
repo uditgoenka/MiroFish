@@ -102,6 +102,7 @@ MiroFish 致力于打造映射现实的群体智能镜像，通过捕捉个体�
 | **Node.js** | 18+ | 前端运行环境，包含 npm | `node -v` |
 | **Python** | ≥3.11, ≤3.12 | 后端运行环境 | `python --version` |
 | **uv** | 最新版 | Python 包管理器 | `uv --version` |
+| **OpenViking** | 最新版 | 本地上下文数据库（本地模式，无需注册） | [github.com/volcengine/OpenViking](https://github.com/volcengine/OpenViking) |
 
 #### 1. 配置环境变量
 
@@ -122,9 +123,10 @@ LLM_API_KEY=your_api_key
 LLM_BASE_URL=https://dashscope.aliyuncs.com/compatible-mode/v1
 LLM_MODEL_NAME=qwen-plus
 
-# Zep Cloud 配置
-# 每月免费额度即可支撑简单使用：https://app.getzep.com/
-ZEP_API_KEY=your_zep_api_key
+# OpenViking 配置（本地自托管上下文数据库，无需注册）
+# 默认本地运行，无需 API 密钥
+# 项目地址：https://github.com/volcengine/OpenViking
+OPENVIKING_MODE=local
 ```
 
 #### 2. 安装依赖
